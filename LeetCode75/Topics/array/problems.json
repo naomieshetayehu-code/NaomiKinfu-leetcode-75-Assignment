@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T19:13:01.056Z",
+  "updatedAt": "2026-12-16T19:13:08.424Z",
   "problems": [
     {
       "frontendId": "11",
@@ -44,6 +44,26 @@
           "path": "LeetCode75/0334-increasing-triplet-subsequence/0334-increasing-triplet-subsequence.py",
           "sha": "74c7884704bc6c94bbe0f9f4932f7f623b87d76e",
           "lastSyncedAt": "2026-12-16T19:13:01.056Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "605",
+      "title": "Can Place Flowers",
+      "slug": "can-place-flowers",
+      "problemName": "0605-can-place-flowers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/can-place-flowers/",
+      "folderPath": "LeetCode75/0605-can-place-flowers/",
+      "readmePath": "LeetCode75/0605-can-place-flowers/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0605-can-place-flowers.py",
+          "path": "LeetCode75/0605-can-place-flowers/0605-can-place-flowers.py",
+          "sha": "03a2cf5181b70c01f5a193b137111baf691830cf",
+          "lastSyncedAt": "2026-12-16T19:13:08.424Z"
         }
       ]
     },
