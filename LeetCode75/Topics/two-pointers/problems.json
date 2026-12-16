@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-16T19:14:04.645Z",
+  "updatedAt": "2026-12-16T19:14:17.875Z",
   "problems": [
     {
       "frontendId": "11",
@@ -44,6 +44,26 @@
           "path": "LeetCode75/0151-reverse-words-in-a-string/0151-reverse-words-in-a-string.py",
           "sha": "8f35ed4003f184a66a00c73696dd5713991de0e0",
           "lastSyncedAt": "2026-12-16T19:13:53.790Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "283",
+      "title": "Move Zeroes",
+      "slug": "move-zeroes",
+      "problemName": "0283-move-zeroes",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/move-zeroes/",
+      "folderPath": "LeetCode75/0283-move-zeroes/",
+      "readmePath": "LeetCode75/0283-move-zeroes/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0283-move-zeroes.py",
+          "path": "LeetCode75/0283-move-zeroes/0283-move-zeroes.py",
+          "sha": "38b1656e99498a9abc9d95a8db1c84a31c9e7779",
+          "lastSyncedAt": "2026-12-16T19:14:17.875Z"
         }
       ]
     },
