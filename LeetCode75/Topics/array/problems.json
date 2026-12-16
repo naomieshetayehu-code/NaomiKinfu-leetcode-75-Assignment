@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T19:11:12.404Z",
+  "updatedAt": "2026-12-16T19:11:25.099Z",
   "problems": [
     {
       "frontendId": "1431",
@@ -24,6 +24,26 @@
           "path": "LeetCode75/1431-kids-with-the-greatest-number-of-candies/1431-kids-with-the-greatest-number-of-candies.py",
           "sha": "aa13201e6a14ac852edf8b291f7b0e9a5b022467",
           "lastSyncedAt": "2026-12-16T19:11:12.404Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1679",
+      "title": "Max Number of K-Sum Pairs",
+      "slug": "max-number-of-k-sum-pairs",
+      "problemName": "1679-max-number-of-k-sum-pairs",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/max-number-of-k-sum-pairs/",
+      "folderPath": "LeetCode75/1679-max-number-of-k-sum-pairs/",
+      "readmePath": "LeetCode75/1679-max-number-of-k-sum-pairs/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1679-max-number-of-k-sum-pairs.py",
+          "path": "LeetCode75/1679-max-number-of-k-sum-pairs/1679-max-number-of-k-sum-pairs.py",
+          "sha": "8a3d9f5e20d4630ad77dc350ecebcbc4f03e23f5",
+          "lastSyncedAt": "2026-12-16T19:11:25.099Z"
         }
       ]
     }
