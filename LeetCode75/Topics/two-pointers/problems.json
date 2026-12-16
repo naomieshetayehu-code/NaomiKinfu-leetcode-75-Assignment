@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-16T19:14:30.999Z",
+  "updatedAt": "2026-12-16T19:15:43.270Z",
   "problems": [
     {
       "frontendId": "11",
@@ -144,6 +144,26 @@
           "path": "LeetCode75/1679-max-number-of-k-sum-pairs/1679-max-number-of-k-sum-pairs.py",
           "sha": "8a3d9f5e20d4630ad77dc350ecebcbc4f03e23f5",
           "lastSyncedAt": "2026-12-16T19:11:25.099Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1768",
+      "title": "Merge Strings Alternately",
+      "slug": "merge-strings-alternately",
+      "problemName": "1768-merge-strings-alternately",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-strings-alternately/",
+      "folderPath": "LeetCode75/1768-merge-strings-alternately/",
+      "readmePath": "LeetCode75/1768-merge-strings-alternately/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1768-merge-strings-alternately.py",
+          "path": "LeetCode75/1768-merge-strings-alternately/1768-merge-strings-alternately.py",
+          "sha": "d08a49ad9d3fe282d534f119e994afbd14773a57",
+          "lastSyncedAt": "2026-12-16T19:15:43.270Z"
         }
       ]
     }
