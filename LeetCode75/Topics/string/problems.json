@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-16T19:14:30.999Z",
+  "updatedAt": "2026-12-16T19:15:43.270Z",
   "problems": [
     {
       "frontendId": "151",
@@ -84,6 +84,26 @@
           "path": "LeetCode75/0443-string-compression/0443-string-compression.py",
           "sha": "02d80988a83287053d59cff3fe3ae0f150759337",
           "lastSyncedAt": "2026-12-16T19:12:38.441Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1768",
+      "title": "Merge Strings Alternately",
+      "slug": "merge-strings-alternately",
+      "problemName": "1768-merge-strings-alternately",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-strings-alternately/",
+      "folderPath": "LeetCode75/1768-merge-strings-alternately/",
+      "readmePath": "LeetCode75/1768-merge-strings-alternately/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1768-merge-strings-alternately.py",
+          "path": "LeetCode75/1768-merge-strings-alternately/1768-merge-strings-alternately.py",
+          "sha": "d08a49ad9d3fe282d534f119e994afbd14773a57",
+          "lastSyncedAt": "2026-12-16T19:15:43.270Z"
         }
       ]
     }
