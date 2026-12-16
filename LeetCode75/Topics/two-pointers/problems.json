@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-16T19:12:06.866Z",
+  "updatedAt": "2026-12-16T19:12:38.441Z",
   "problems": [
     {
       "frontendId": "11",
@@ -24,6 +24,26 @@
           "path": "LeetCode75/0011-container-with-most-water/0011-container-with-most-water.py",
           "sha": "650e6e203ae94b6fce3128d621d09f8f06fe0652",
           "lastSyncedAt": "2026-12-16T19:12:06.866Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "443",
+      "title": "String Compression",
+      "slug": "string-compression",
+      "problemName": "0443-string-compression",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/string-compression/",
+      "folderPath": "LeetCode75/0443-string-compression/",
+      "readmePath": "LeetCode75/0443-string-compression/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0443-string-compression.py",
+          "path": "LeetCode75/0443-string-compression/0443-string-compression.py",
+          "sha": "02d80988a83287053d59cff3fe3ae0f150759337",
+          "lastSyncedAt": "2026-12-16T19:12:38.441Z"
         }
       ]
     },
