@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "prefix-sum",
+    "name": "Prefix Sum",
+    "tagId": "61068"
+  },
+  "updatedAt": "2026-12-16T19:13:30.854Z",
+  "problems": [
+    {
+      "frontendId": "238",
+      "title": "Product of Array Except Self",
+      "slug": "product-of-array-except-self",
+      "problemName": "0238-product-of-array-except-self",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/product-of-array-except-self/",
+      "folderPath": "LeetCode75/0238-product-of-array-except-self/",
+      "readmePath": "LeetCode75/0238-product-of-array-except-self/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0238-product-of-array-except-self.py",
+          "path": "LeetCode75/0238-product-of-array-except-self/0238-product-of-array-except-self.py",
+          "sha": "301f5e2c9b4919afb955b418432ffc8fe482412f",
+          "lastSyncedAt": "2026-12-16T19:13:30.854Z"
+        }
+      ]
+    }
+  ]
+}
