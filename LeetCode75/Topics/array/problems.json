@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T19:13:08.424Z",
+  "updatedAt": "2026-12-16T19:13:30.854Z",
   "problems": [
     {
       "frontendId": "11",
@@ -24,6 +24,26 @@
           "path": "LeetCode75/0011-container-with-most-water/0011-container-with-most-water.py",
           "sha": "650e6e203ae94b6fce3128d621d09f8f06fe0652",
           "lastSyncedAt": "2026-12-16T19:12:06.866Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "238",
+      "title": "Product of Array Except Self",
+      "slug": "product-of-array-except-self",
+      "problemName": "0238-product-of-array-except-self",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/product-of-array-except-self/",
+      "folderPath": "LeetCode75/0238-product-of-array-except-self/",
+      "readmePath": "LeetCode75/0238-product-of-array-except-self/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0238-product-of-array-except-self.py",
+          "path": "LeetCode75/0238-product-of-array-except-self/0238-product-of-array-except-self.py",
+          "sha": "301f5e2c9b4919afb955b418432ffc8fe482412f",
+          "lastSyncedAt": "2026-12-16T19:13:30.854Z"
         }
       ]
     },
