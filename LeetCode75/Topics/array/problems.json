@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T19:14:49.094Z",
+  "updatedAt": "2026-12-16T19:15:11.093Z",
   "problems": [
     {
       "frontendId": "11",
@@ -104,6 +104,26 @@
           "path": "LeetCode75/0605-can-place-flowers/0605-can-place-flowers.py",
           "sha": "03a2cf5181b70c01f5a193b137111baf691830cf",
           "lastSyncedAt": "2026-12-16T19:14:49.094Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1207",
+      "title": "Unique Number of Occurrences",
+      "slug": "unique-number-of-occurrences",
+      "problemName": "1207-unique-number-of-occurrences",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-number-of-occurrences/",
+      "folderPath": "LeetCode75/1207-unique-number-of-occurrences/",
+      "readmePath": "LeetCode75/1207-unique-number-of-occurrences/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1207-unique-number-of-occurrences.py",
+          "path": "LeetCode75/1207-unique-number-of-occurrences/1207-unique-number-of-occurrences.py",
+          "sha": "30768beb0b25a2d38e0ed7b954124b20d7f142a8",
+          "lastSyncedAt": "2026-12-16T19:15:11.093Z"
         }
       ]
     },
