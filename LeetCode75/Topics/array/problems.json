@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T19:12:06.866Z",
+  "updatedAt": "2026-12-16T19:13:01.056Z",
   "problems": [
     {
       "frontendId": "11",
@@ -24,6 +24,26 @@
           "path": "LeetCode75/0011-container-with-most-water/0011-container-with-most-water.py",
           "sha": "650e6e203ae94b6fce3128d621d09f8f06fe0652",
           "lastSyncedAt": "2026-12-16T19:12:06.866Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "334",
+      "title": "Increasing Triplet Subsequence",
+      "slug": "increasing-triplet-subsequence",
+      "problemName": "0334-increasing-triplet-subsequence",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/increasing-triplet-subsequence/",
+      "folderPath": "LeetCode75/0334-increasing-triplet-subsequence/",
+      "readmePath": "LeetCode75/0334-increasing-triplet-subsequence/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0334-increasing-triplet-subsequence.py",
+          "path": "LeetCode75/0334-increasing-triplet-subsequence/0334-increasing-triplet-subsequence.py",
+          "sha": "74c7884704bc6c94bbe0f9f4932f7f623b87d76e",
+          "lastSyncedAt": "2026-12-16T19:13:01.056Z"
         }
       ]
     },
