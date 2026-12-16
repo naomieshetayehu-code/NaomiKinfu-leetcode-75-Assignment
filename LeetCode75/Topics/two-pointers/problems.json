@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-16T19:14:17.875Z",
+  "updatedAt": "2026-12-16T19:14:30.999Z",
   "problems": [
     {
       "frontendId": "11",
@@ -84,6 +84,26 @@
           "path": "LeetCode75/0345-reverse-vowels-of-a-string/0345-reverse-vowels-of-a-string.py",
           "sha": "91c699c2a806b8a7873c1a23665bd051c14b1343",
           "lastSyncedAt": "2026-12-16T19:14:04.645Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "392",
+      "title": "Is Subsequence",
+      "slug": "is-subsequence",
+      "problemName": "0392-is-subsequence",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/is-subsequence/",
+      "folderPath": "LeetCode75/0392-is-subsequence/",
+      "readmePath": "LeetCode75/0392-is-subsequence/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0392-is-subsequence.py",
+          "path": "LeetCode75/0392-is-subsequence/0392-is-subsequence.py",
+          "sha": "866fe8856eea57df5d8aeee0543cc08d7dd5a041",
+          "lastSyncedAt": "2026-12-16T19:14:30.999Z"
         }
       ]
     },
